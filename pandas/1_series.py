@@ -10,5 +10,5 @@ print(series.loc["a"])  #"loc" -> this for location by label
 series.loc['a']=12344
 print(series.loc["a"])
 #"iloc" -> this for location by integer label(depending on the position it will find them)
-print(series.iloc[3])
+print(series.iloc[2])
 print(student)

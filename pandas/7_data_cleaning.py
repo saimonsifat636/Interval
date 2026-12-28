@@ -17,7 +17,7 @@ print(pop)
 # print(specific)
 
 
-# fillna -> mean
+# fillna -> with the mean of that table.
 m=data['Calories'].mean()
 print('\n\n',m,'\n\n')
 data=data.fillna({'Calories':m},inplace=True)
@@ -26,5 +26,5 @@ print(data)
 
 # find mode-> most frequent number
 
-freq=data['Calories'].mode()[0,1]
+freq=data['Calories'].mode()[0]
 print(freq)

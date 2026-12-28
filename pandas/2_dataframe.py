@@ -44,6 +44,6 @@ data={
 
 data=pd.DataFrame(data)
 
-
+print(data)
 print(data.loc[0],"\n\n")
-print(data.loc[[0,1,2]])  # -> selective kiso col er jonno eita use kora jabe
+print(data.loc[[0,3]])  # -> selective kiso col er jonno eita use kora jabe
